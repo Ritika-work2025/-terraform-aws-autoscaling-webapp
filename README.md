@@ -3,16 +3,17 @@ VPC, two public subnets, security groups, an Application Load Balancer and an Au
 
 <img width="1344" height="844" alt="image" src="https://github.com/user-attachments/assets/c554a95f-465e-40fc-8cec-dbe832250902" />
 
-how I build this 
-I install the terraform
-than config to AWS using command aws configure
+## command i used
+I install the terraform <br>
+than config to AWS using command aws configure <br>
 
-Terraform init
-Terraform plan 
-Terraform apply
-Terraform destroy
-git push 
-git commit 
+Terraform init<br>
+Terraform plan <br>
+Terraform apply<br>
+Terraform destroy<br>
+git push <br>
+git commit <br>
+
 VPC
 <img width="1155" height="602" alt="vpc" src="https://github.com/user-attachments/assets/16e42001-9191-4c1b-91f6-20ccf734f881" />
 
